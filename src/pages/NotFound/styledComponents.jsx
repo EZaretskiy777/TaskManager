@@ -29,7 +29,7 @@ export const GoHomeLink = styled(Link)`
   width: fit-content;
   padding: 10px;
   border-radius: 4px;
-  background-color: #565eef;
+  background-color: green;
   color: #ffffff;
   border: none;
   font-size: 20px;
